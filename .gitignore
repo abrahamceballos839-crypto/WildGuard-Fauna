@@ -190,8 +190,9 @@ __marimo__/
 dataset_animals10/
 saved_models/
 models/*.pkl
+models/*.keras
 *.pkl
-processed_data/
+#processed_data/
 *.zip
 *.npz
 raw-img/

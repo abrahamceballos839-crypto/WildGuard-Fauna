@@ -1,0 +1,22 @@
+{
+  "SVM": {
+    "cv_accuracy": 0.5735331448131269,
+    "mejores_hiperparametros": {
+      "svc__C": "10.0",
+      "svc__kernel": "rbf"
+    }
+  },
+  "LogisticRegression": {
+    "cv_accuracy": 0.5004092501467464,
+    "mejores_hiperparametros": {
+      "C": "0.1"
+    }
+  },
+  "RandomForest": {
+    "cv_accuracy": 0.504447750105064,
+    "mejores_hiperparametros": {
+      "max_depth": "20",
+      "n_estimators": "100"
+    }
+  }
+}
