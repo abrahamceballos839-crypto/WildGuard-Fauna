@@ -1,4 +1,4 @@
-politica,retorno_medio,% episodios batería agotada (eval),% agotada últimos 100 ep. de entrenamiento,pasos medios,fotos medias,fotos con error CNN,fotos baja confianza,recargas útiles,epsilon final
-Aleatoria,-143.66,100.0,,60.87,5.85,0.38,0.31,0.16,
-SARSA A,116.11,100.0,100.0,50.0,20.0,0.87,0.89,0.0,0.17
-SARSA B,196.64,0.0,13.0,200.0,16.0,0.74,0.72,5.0,0.05
+politica,retorno_medio,% episodios batería agotada (eval),% agotada últimos 100 ep. entrenamiento,pasos medios,fotos medias,fotos con error CNN,fotos baja confianza,recargas útiles,epsilon final
+Aleatoria,-143.94,100.0,N/A,60.87,5.85,0.45,0.17,0.16,N/A
+SARSA A,59.97,100.0,100.0,97.0,16.0,0.78,0.57,1.0,0.165
+SARSA B,203.71,0.0,6.0,200.0,14.0,0.73,0.45,6.0,0.05
