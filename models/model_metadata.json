@@ -1,5 +1,5 @@
 {
-    "model_name": "4. Transfer Learning - EfficientNetB0",
+    "model_name": "EfficientNetB0 (TL)",
     "model_path": "models/wildguard_cnn_final.keras",
     "input_shape": [
         128,
@@ -23,9 +23,9 @@
         "scoiattolo"
     ],
     "test_metrics": {
-        "accuracy": 0.9478,
-        "precision_macro": 0.9402,
-        "recall_macro": 0.9478,
-        "f1_score_macro": 0.9437
+        "accuracy": 0.9500891265597148,
+        "precision_macro": 0.9445574464998568,
+        "recall_macro": 0.9481580628359657,
+        "f1_macro": 0.9461210378607463
     }
 }

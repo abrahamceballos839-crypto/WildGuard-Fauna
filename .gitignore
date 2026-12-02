@@ -189,8 +189,9 @@ __marimo__/
 # --- WildGuard-Fauna: Control de Datos y Modelos ---
 dataset_animals10/
 saved_models/
-models/
+models/*.pkl
+models/*.keras
+*.pkl
 processed_data/
 *.zip
 *.npz
-raw-img/

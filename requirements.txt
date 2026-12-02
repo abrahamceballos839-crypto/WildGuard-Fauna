@@ -12,10 +12,11 @@ joblib>=1.1.0
 jupyter
 
 # --- Entrega 2: CNN (descomentar al iniciar) ---
-# tensorflow>=2.10.0
+tensorflow>=2.10.0
 # o bien:
 # torch>=2.0.0
 # torchvision>=0.15.0
 
 # --- Entrega 3: aprendizaje por refuerzo ---
-# gymnasium>=0.29.0
+gymnasium>=0.29.0
+gradio
